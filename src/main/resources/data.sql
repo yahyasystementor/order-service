@@ -1,0 +1,1 @@
+INSERT INTO orders (id, customer_id) values (1,1);
